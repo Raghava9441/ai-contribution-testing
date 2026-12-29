@@ -1,0 +1,44 @@
+#  AI contribution -> Jira
+#
+#  All the logic lives in Raghava9441/dtv-ai-ledger, pinned at @v1. Nothing is vendored here on
+#  purpose: the recorder and the reporter must agree byte for byte on the normalise/hash rules, and
+#  a copy in each consuming repository is exactly how that drift starts.
+#
+#  Requires, in this repository's Settings -> Secrets and variables -> Actions:
+#    JIRA_SERVICE_ACCOUNT_EMAIL
+#    JIRA_SERVICE_ACCOUNT_TOKEN
+#  `secrets: inherit` passes both through. Use a service account, not a personal token -- the Jira
+#  write is attributed to whoever owns the credential.
+
+name: AI Contribution
+
+on:
+  # Measures a pull request once it MERGES. The reusable workflow checks
+  # `github.event.pull_request.merged == true`, so a PR closed without merging is skipped.
+  pull_request:
+    types: [closed]
+
+  # Backfill or preview a single PR by hand. Defaults to a dry run so that re-measuring an old PR
+  # cannot overwrite a Jira field by accident.
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: "PR number to measure"
+        required: true
+        type: string
+      dry-run:
+        description: "Compute and log only; write nothing to Jira"
+        required: false
+        type: boolean
+        default: true
+
+jobs:
+  ai-contribution:
+    uses: Raghava9441/dtv-ai-ledger/.github/workflows/ai-contribution.yml@v1
+    with:
+      # `inputs` is empty on the pull_request event, and the called workflow types `dry-run` as a
+      # boolean -- passing "" there fails the call before any step runs. The fallbacks keep both
+      # triggers valid: on a merge this resolves to ("", false), which is the automatic path.
+      pr: ${{ inputs.pr || '' }}
+      dry-run: ${{ inputs.dry-run || false }}
+    secrets: inherit
