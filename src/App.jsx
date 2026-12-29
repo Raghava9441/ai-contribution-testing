@@ -2,10 +2,24 @@ import { useState } from 'react'
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
+import { TaskForm } from './components/TaskForm'
+import { TaskList } from './components/TaskList'
+import { useTasks } from './hooks/useTasks'
+import './components/TaskList.css'
 import './App.css'
 
 function App() {
   const [count, setCount] = useState(0)
+  const {
+    tasks,
+    filter,
+    stats,
+    addTask,
+    toggleTask,
+    removeTask,
+    clearCompleted,
+    setFilter,
+  } = useTasks()
 
   return (
     <>
@@ -28,6 +42,25 @@ function App() {
         >
           Count is {count}
         </button>
+      </section>
+
+      <div className="ticks"></div>
+
+      <section id="tasks" className="task-panel">
+        <h2>Task tracker</h2>
+        <p className="task-lede">
+          A small stateful feature, persisted to localStorage.
+        </p>
+        <TaskForm onAdd={addTask} />
+        <TaskList
+          tasks={tasks}
+          filter={filter}
+          stats={stats}
+          onToggle={toggleTask}
+          onRemove={removeTask}
+          onFilterChange={setFilter}
+          onClearCompleted={clearCompleted}
+        />
       </section>
 
       <div className="ticks"></div>
