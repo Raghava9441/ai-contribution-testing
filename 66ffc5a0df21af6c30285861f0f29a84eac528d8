@@ -1,0 +1,47 @@
+index.html
+  s_1cafa38cf23c7d::t_708567f8758cd4 1-13
+vite.config.js
+  s_1cafa38cf23c7d::t_708567f8758cd4 1-7
+src/index.css
+  s_1cafa38cf23c7d::t_708567f8758cd4 1-111
+src/App.css
+  s_1cafa38cf23c7d::t_708567f8758cd4 1-184
+src/assets/vite.svg
+  s_1cafa38cf23c7d::t_708567f8758cd4 1
+README.md
+  s_1cafa38cf23c7d::t_708567f8758cd4 1-16
+.gitignore
+  s_1cafa38cf23c7d::t_708567f8758cd4 1-24
+public/icons.svg
+  s_1cafa38cf23c7d::t_708567f8758cd4 1-24
+src/App.jsx
+  s_1cafa38cf23c7d::t_708567f8758cd4 1-122
+.oxlintrc.json
+  s_1cafa38cf23c7d::t_708567f8758cd4 1-8
+src/assets/react.svg
+  s_1cafa38cf23c7d::t_708567f8758cd4 1
+package.json
+  s_1cafa38cf23c7d::t_708567f8758cd4 1-23
+src/main.jsx
+  s_1cafa38cf23c7d::t_708567f8758cd4 1-10
+public/favicon.svg
+  s_1cafa38cf23c7d::t_708567f8758cd4 1
+package-lock.json
+  s_1cafa38cf23c7d::t_a9960d383da513 1-1353
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5e228f4664e52692842b736e53d7de3f71d82142",
+  "prompts": {},
+  "sessions": {
+    "s_1cafa38cf23c7d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c92e9521-567e-40c0-a6d5-ea9631b33ad5",
+        "model": "claude-opus-5"
+      },
+      "human_author": "Raghavendra Reddy Bollapu <raghavendra.reddy.bollapu@ibm.com>"
+    }
+  }
+}
