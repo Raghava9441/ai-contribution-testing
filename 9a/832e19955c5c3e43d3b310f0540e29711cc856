@@ -1,0 +1,28 @@
+src/components/TaskForm.jsx
+  s_1cafa38cf23c7d::t_337086e4aa9ba4 1-85
+src/hooks/useTasks.js
+  s_1cafa38cf23c7d::t_2384ce30c728c2 1-119
+src/components/TaskList.css
+  s_1cafa38cf23c7d::t_1e1c9aff82ceac 1-182
+src/App.jsx
+  s_1cafa38cf23c7d::t_914a0bb7e6c445 49-67
+  s_1cafa38cf23c7d::t_c6bbe08830163b 5-8,13-22
+src/components/TaskList.jsx
+  s_1cafa38cf23c7d::t_6a7043d0c8a28b 1-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9a832e19955c5c3e43d3b310f0540e29711cc856",
+  "prompts": {},
+  "sessions": {
+    "s_1cafa38cf23c7d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c92e9521-567e-40c0-a6d5-ea9631b33ad5",
+        "model": "claude-opus-5"
+      },
+      "human_author": "Raghavendra Reddy Bollapu <raghavendra.reddy.bollapu@ibm.com>"
+    }
+  }
+}
