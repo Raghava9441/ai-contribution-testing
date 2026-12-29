@@ -1,0 +1,19 @@
+.github/workflows/ai-contribution.yml
+  s_1cafa38cf23c7d::t_add4705a2ac8d6 1-44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3859dc2551ed7b06d5b650f23072696c1e48897d",
+  "prompts": {},
+  "sessions": {
+    "s_1cafa38cf23c7d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c92e9521-567e-40c0-a6d5-ea9631b33ad5",
+        "model": "claude-opus-5"
+      },
+      "human_author": "Raghavendra Reddy Bollapu <raghavendra.reddy.bollapu@ibm.com>"
+    }
+  }
+}
