@@ -2,6 +2,8 @@ import { useState } from 'react'
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
+import { ThemeToggle } from './components/ThemeToggle'
+import './components/ThemeToggle.css'
 import './App.css'
 
 function App() {
@@ -28,6 +30,17 @@ function App() {
         >
           Count is {count}
         </button>
+      </section>
+
+      <div className="ticks"></div>
+
+      <section id="appearance" className="theme-panel">
+        <h2>Appearance</h2>
+        <p className="theme-lede">
+          Follows your system setting until you pin a theme. The choice persists
+          across reloads and stays in step across open tabs.
+        </p>
+        <ThemeToggle />
       </section>
 
       <div className="ticks"></div>
