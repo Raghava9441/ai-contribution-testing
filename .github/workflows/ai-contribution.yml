@@ -32,6 +32,16 @@ on:
         type: boolean
         default: true
 
+# A called workflow cannot hold more permission than its caller, and this repository's default
+# GITHUB_TOKEN is "contents and packages, read" -- so the callee's `pull-requests: read` exceeded
+# what it was given and the call was rejected before any step ran ("startup failure"). Granting the
+# two scopes here is narrower than switching the repository to read-and-write for every workflow:
+# nothing below needs to write to the repository at all. The only write anywhere is to Jira, over a
+# separate service-account token.
+permissions:
+  contents: read
+  pull-requests: read
+
 jobs:
   ai-contribution:
     uses: Raghava9441/dtv-ai-ledger/.github/workflows/ai-contribution.yml@v1
