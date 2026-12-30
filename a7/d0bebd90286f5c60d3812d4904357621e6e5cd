@@ -1,0 +1,27 @@
+src/components/PalettePreview.jsx
+  s_1cafa38cf23c7d::t_07c3c0e025203b 1-39
+src/components/ThemeToggle.css
+  s_1cafa38cf23c7d::t_224c8f47069d0a 102-151
+src/components/ThemeToggle.jsx
+  s_1cafa38cf23c7d::t_36cd5ed816f150 1
+  s_1cafa38cf23c7d::t_b6a6ea288e8a16 3
+  s_1cafa38cf23c7d::t_00abbadb464be7 48,50,58-63
+  s_1cafa38cf23c7d::t_39e2887ede171c 81-82
+  s_1cafa38cf23c7d::t_7be68d85578e87 19-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a7d0bebd90286f5c60d3812d4904357621e6e5cd",
+  "prompts": {},
+  "sessions": {
+    "s_1cafa38cf23c7d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c92e9521-567e-40c0-a6d5-ea9631b33ad5",
+        "model": "claude-opus-5"
+      },
+      "human_author": "Raghavendra Reddy Bollapu <raghavendra.reddy.bollapu@ibm.com>"
+    }
+  }
+}
